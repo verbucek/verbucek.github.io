@@ -107,8 +107,8 @@
 
   /* bardage */
   .site { display: block; margin-top: 36px; position: relative; background: var(--ink); aspect-ratio: 16 / 7; overflow: hidden; }
-  .site .img { position: absolute; inset: 0; background: center / cover no-repeat; filter: grayscale(1) contrast(1.1); transition: filter .5s; }
-  .site:hover .img { filter: none; }
+  .site .img { position: absolute; inset: 0; background: center / cover no-repeat; transition: transform .6s; }
+  .site:hover .img { transform: scale(1.03); }
   .site .over { position: absolute; left: 0; right: 0; bottom: 0; display: flex; justify-content: space-between; align-items: end; padding: 18px 20px; color: #fff; mix-blend-mode: difference; }
   .site .over b { font-size: clamp(30px, 6vw, 92px); letter-spacing: -.05em; line-height: .85; text-transform: uppercase; }
   .site .over span { font-size: 28px; }
@@ -247,7 +247,7 @@
         <p>I designed and built the website with AI-assisted development, and researched potential customers for the façade and flooring lines.</p>
       </div>
       <a class="site rv" href="https://www.bardage.sk" target="_blank" rel="noopener" aria-label="Open bardage.sk">
-        <div class="img" style="background-image:url('https://www.bardage.sk/foto/web/salet-fasada-retus.jpg')"></div>
+        <div class="img" style="background-image:url('bardage-chalet.jpg')"></div>
         <div class="over"><b>bardage.sk</b><span>↗</span></div>
       </a>
     </div>
