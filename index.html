@@ -78,6 +78,10 @@
   .facts b { display: block; font-size: 12px; text-transform: uppercase; letter-spacing: .04em; color: var(--grey); margin-bottom: 2px; }
   .cols2 { display: grid; grid-template-columns: 1fr 1fr; column-gap: var(--gut); }
   .cols2 p { margin: 0 0 14px; font-size: 17px; }
+  .pwr { display: grid; grid-template-columns: repeat(3, 1fr); column-gap: var(--gut); }
+  .pwr > div { border-top: 3px solid var(--hot); padding-top: 10px; }
+  .pwr p { margin: 6px 0 0; font-size: 17px; line-height: 1.4; }
+  .try { margin: 34px 0 0; font-size: 17px; font-weight: 700; }
 
   /* Demo as a typographic table */
   .demo { margin-top: 48px; border-top: 2px solid var(--ink); }
@@ -142,7 +146,7 @@
   @media (max-width: 860px) {
     .strip .a { grid-column: 1 / 8; } .strip .d { grid-column: 8 / 13; }
     .hero-meta .deg, .hero-meta .seek { grid-column: 1 / -1; text-align: left; margin-bottom: 8px; }
-    .pillars, .facts, .cols2, .skills, footer .lk { grid-template-columns: 1fr; row-gap: 22px; }
+    .pillars, .facts, .cols2, .pwr, .skills, footer .lk { grid-template-columns: 1fr; row-gap: 22px; }
     .statement h2, .statement p, .big-n, .sec-body { grid-column: 1 / -1; }
     .statement p { margin-top: 28px; }
     .big-n { margin-bottom: 18px; }
@@ -161,7 +165,6 @@
 <body>
 
 <header class="strip g lab">
-  <a class="a" href="#">Veronika Bučeková · Portfolio</a>
   <a class="d" href="#contact"><span class="dot"></span>Available from 2027</a>
 </header>
 
@@ -173,15 +176,15 @@
   <section class="g hero-meta thin">
     <span class="deg">MSc Biomass Technology at TUM &amp; BOKU</span>
     <div class="pillars">
-      <div class="pillar rv"><div class="n">01</div><h3>Operations</h3><p>Invoices, price lists, documents and the everyday admin that keeps a company running.</p></div>
-      <div class="pillar rv"><div class="n">02</div><h3>Energy &amp; LCA</h3><p>Life cycle assessment, energy process engineering, energy economics, geothermal energy and wood-based resources.</p></div>
-      <div class="pillar rv"><div class="n">03</div><h3>AI &amp; digital</h3><p>Structuring company knowledge, local AI models, workflow automation and websites.</p></div>
+      <div class="pillar rv"><div class="n">01</div><h3>Operations</h3><p>Invoices, price lists and the daily admin that keeps a small company running.</p></div>
+      <div class="pillar rv"><div class="n">02</div><h3>Energy &amp; LCA</h3><p>Life cycle assessment, energy economics and wood as a resource.</p></div>
+      <div class="pillar rv"><div class="n">03</div><h3>AI &amp; digital</h3><p>Local AI, organised company knowledge and websites.</p></div>
     </div>
   </section>
 
   <section class="g statement">
     <h2 class="rv">Less chaos.<br>More done<span class="sq"></span></h2>
-    <p class="rv">I study biomass and energy, and I make small businesses run more smoothly with good structure, digital tools and AI.</p>
+    <p class="rv">I study biomass and energy at TUM, and I help a small wood company in Slovakia work faster: clear structure, simple tools, and AI that runs on its own computers.</p>
   </section>
 
   <section>
@@ -202,10 +205,12 @@
         <div><b>Role</b>Business Operations &amp; Digitalisation Intern</div>
         <div><b>Status</b>In trial since Dec 2026</div>
       </div>
-      <div class="cols2">
-        <p>Knowledge about products, prices, customers and processes lived in people's heads and scattered files. AI chats helped, but each started from zero, long conversations hit limits, and company data ended up pasted into cloud tools.</p>
-        <p>I turned it into plain, structured files and one rule for reading them: a short overview first, then only the files a task needs. I also led the company's move from cloud chatbots like ChatGPT to local AI models, so the data stays on the company's own machines.</p>
+      <div class="pwr">
+        <div class="rv"><span class="lab">The problem</span><p>Company know-how lived in people's heads and scattered files. Every AI chat started from zero, and company data was being pasted into ChatGPT.</p></div>
+        <div class="rv"><span class="lab">What I did</span><p>Wrote it down as short, organised files with one rule: read the one-page overview first, then only what the task needs. And moved the company from ChatGPT to AI on its own computers.</p></div>
+        <div class="rv"><span class="lab">The result</span><p>Focused answers, less copy-pasting, and company data that never leaves the office.</p></div>
       </div>
+      <p class="try rv">Try it: pick a task and see how little the AI needs to read.</p>
 
       <div class="demo rv" aria-label="Interactive illustration of stage-by-stage context loading">
         <div class="demo-ctrl">
@@ -242,9 +247,10 @@
         <div><b>Work</b>Design, build (Slovak and English), customer research</div>
         <div><b>Market</b>Mountain chalets and cottages, mainly in the Alps</div>
       </div>
-      <div class="cols2">
-        <p>The owner launched a second business selling old wood, and new wood given an aged look by thermal treatment, steaming, brushing or hewing. Products are façades, flooring, beams and furniture panels, all dried and finished in Slovakia.</p>
-        <p>I designed and built the website with AI-assisted development, and researched potential customers for the façade and flooring lines.</p>
+      <div class="pwr">
+        <div class="rv"><span class="lab">The brief</span><p>The owner started a second business: old wood, and new wood made to look old. Façades, floors, beams and furniture panels for mountain chalets.</p></div>
+        <div class="rv"><span class="lab">What I did</span><p>Designed and built the website in Slovak and English with AI-assisted development.</p></div>
+        <div class="rv"><span class="lab">Beyond the site</span><p>Found potential customers for the façade and flooring lines.</p></div>
       </div>
       <a class="site rv" href="https://www.bardage.sk" target="_blank" rel="noopener" aria-label="Open bardage.sk">
         <div class="img" style="background-image:url('bardage-chalet.jpg')"></div>
