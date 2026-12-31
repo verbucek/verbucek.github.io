@@ -38,7 +38,7 @@
   .strip a:hover { color: var(--hot); }
 
   /* Hero */
-  .name { grid-column: 1 / -1; font-weight: 700; text-transform: uppercase; font-size: clamp(56px, 15.2vw, 236px); line-height: .9; letter-spacing: -.055em; margin: 28px 0 0; }
+  .name { grid-column: 1 / -1; font-weight: 700; text-transform: uppercase; font-size: clamp(44px, 9vw, 140px); line-height: .9; letter-spacing: -.055em; margin: 28px 0 0; }
   .name span { display: block; }
   .name .l2 { text-align: right; margin-top: .08em; }
   .hero-meta { margin-top: 40px; padding-top: 14px; padding-bottom: 80px; }
@@ -52,8 +52,8 @@
 
   /* Statement */
   .statement { background: var(--ink); color: var(--paper); padding-top: 90px; padding-bottom: 90px; }
-  .statement h2 { grid-column: 1 / 10; font-size: clamp(52px, 10vw, 160px); line-height: .86; letter-spacing: -.05em; text-transform: uppercase; margin: 0; }
-  .statement p { grid-column: 10 / 13; align-self: end; margin: 0; color: #bdbdb7; font-size: 17px; }
+  .statement h2 { grid-column: 1 / 10; font-size: clamp(40px, 6vw, 96px); line-height: .86; letter-spacing: -.05em; text-transform: uppercase; margin: 0; }
+  .statement p { grid-column: 10 / 13; align-self: end; margin: 0; color: #bdbdb7; font-size: 16px; }
 
   /* Index */
   .idx-head { padding-top: 70px; padding-bottom: 14px; }
@@ -63,25 +63,25 @@
   .row:last-child { border-bottom: 1px solid var(--ink); }
   .row:hover { background: var(--hot); color: #fff; }
   .row .n { grid-column: 1 / 2; font-weight: 700; }
-  .row .t { grid-column: 2 / 8; font-size: clamp(24px, 3.6vw, 52px); font-weight: 700; letter-spacing: -.035em; line-height: 1; text-transform: uppercase; }
+  .row .t { grid-column: 2 / 8; font-size: clamp(20px, 2.6vw, 36px); font-weight: 700; letter-spacing: -.035em; line-height: 1; text-transform: uppercase; }
   .row .k { grid-column: 8 / 11; }
   .row .y { grid-column: 11 / 12; }
   .row .ar { grid-column: 12 / 13; text-align: right; font-size: 24px; }
 
   /* Section frame */
   section.sec { padding-top: 110px; }
-  .big-n { grid-column: 1 / 4; font-size: clamp(90px, 16vw, 250px); font-weight: 700; line-height: .78; letter-spacing: -.06em; color: var(--hot); }
+  .big-n { grid-column: 1 / 4; font-size: clamp(64px, 10vw, 150px); font-weight: 700; line-height: .78; letter-spacing: -.06em; color: var(--hot); }
   .sec-body { grid-column: 4 / 13; }
-  .sec-body h2 { font-size: clamp(34px, 5vw, 76px); line-height: .92; letter-spacing: -.045em; text-transform: uppercase; margin: 0 0 18px; }
+  .sec-body h2 { font-size: clamp(28px, 3.6vw, 52px); line-height: .92; letter-spacing: -.045em; text-transform: uppercase; margin: 0 0 18px; }
   .facts { display: grid; grid-template-columns: repeat(3, 1fr); column-gap: var(--gut); margin: 28px 0 36px; }
   .facts div { border-top: 1px solid var(--ink); padding-top: 8px; }
   .facts b { display: block; font-size: 12px; text-transform: uppercase; letter-spacing: .04em; color: var(--grey); margin-bottom: 2px; }
   .cols2 { display: grid; grid-template-columns: 1fr 1fr; column-gap: var(--gut); }
-  .cols2 p { margin: 0 0 14px; font-size: 17px; }
+  .cols2 p { margin: 0 0 14px; font-size: 16px; }
   .pwr { display: grid; grid-template-columns: repeat(3, 1fr); column-gap: var(--gut); }
   .pwr > div { border-top: 3px solid var(--hot); padding-top: 10px; }
-  .pwr p { margin: 6px 0 0; font-size: 17px; line-height: 1.4; }
-  .try { margin: 34px 0 0; font-size: 17px; font-weight: 700; }
+  .pwr p { margin: 6px 0 0; font-size: 16px; line-height: 1.4; }
+  .try { margin: 34px 0 0; font-size: 16px; font-weight: 700; }
 
   /* Demo as a typographic table */
   .demo { margin-top: 48px; border-top: 2px solid var(--ink); }
@@ -114,27 +114,27 @@
   .site .img { position: absolute; inset: 0; background: center / cover no-repeat; transition: transform .6s; }
   .site:hover .img { transform: scale(1.03); }
   .site .over { position: absolute; left: 0; right: 0; bottom: 0; display: flex; justify-content: space-between; align-items: end; padding: 18px 20px; color: #fff; mix-blend-mode: difference; }
-  .site .over b { font-size: clamp(30px, 6vw, 92px); letter-spacing: -.05em; line-height: .85; text-transform: uppercase; }
+  .site .over b { font-size: clamp(26px, 4vw, 56px); letter-spacing: -.05em; line-height: .85; text-transform: uppercase; }
   .site .over span { font-size: 28px; }
 
   /* Skills poster */
   .skills { display: grid; grid-template-columns: repeat(4, 1fr); column-gap: var(--gut); margin-top: 32px; }
   .skills div { border-top: 2px solid var(--ink); padding-top: 10px; }
   .skills ul { list-style: none; padding: 0; margin: 10px 0 0; }
-  .skills li { padding: 6px 0; border-bottom: 1px solid #d6d5cf; font-size: 17px; }
+  .skills li { padding: 6px 0; border-bottom: 1px solid #d6d5cf; font-size: 16px; }
 
   /* Background table */
   .tl { margin-top: 32px; border-top: 2px solid var(--ink); }
   .tl .r { display: grid; grid-template-columns: 2fr 5fr 4fr; column-gap: var(--gut); padding: 16px 0; border-bottom: 1px solid var(--ink); align-items: baseline; }
   .tl .r .y { font-weight: 700; font-variant-numeric: tabular-nums; }
-  .tl .r b { font-size: 21px; letter-spacing: -.02em; }
+  .tl .r b { font-size: 18px; letter-spacing: -.02em; }
   .tl .r span { color: #555; }
 
   /* Footer */
   footer { margin-top: 130px; background: var(--hot); color: var(--ink); padding-top: 70px; padding-bottom: 28px; }
-  footer h2 { grid-column: 1 / -1; font-size: clamp(64px, 17vw, 270px); line-height: .8; letter-spacing: -.06em; text-transform: uppercase; margin: 0; }
+  footer h2 { grid-column: 1 / -1; font-size: clamp(48px, 9vw, 140px); line-height: .8; letter-spacing: -.06em; text-transform: uppercase; margin: 0; }
   footer .lk { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(3, 1fr); column-gap: var(--gut); margin-top: 60px; }
-  footer .lk a { border-top: 2px solid var(--ink); padding-top: 10px; font-size: clamp(20px, 2.4vw, 32px); font-weight: 700; letter-spacing: -.02em; display: flex; justify-content: space-between; }
+  footer .lk a { border-top: 2px solid var(--ink); padding-top: 10px; font-size: clamp(18px, 1.8vw, 24px); font-weight: 700; letter-spacing: -.02em; display: flex; justify-content: space-between; }
   footer .lk a:hover { color: #fff; border-color: #fff; }
   footer .lk p { border-top: 2px solid var(--ink); padding-top: 10px; margin: 0; }
   footer .bottom { grid-column: 1 / -1; display: flex; justify-content: space-between; margin-top: 70px; }
